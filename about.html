@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Fresh Oven Bakery</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css"> <!-- Core Styles -->
+    <link rel="stylesheet" href="about.css"> <!-- Page Specific Styles -->
+</head>
+
+<body>
+
+    <!-- Header (Same as Index for Consistency) -->
+    <header>
+        <div class="header-container">
+            <!-- Logo / Title -->
+            <a href="index.html" class="logo">
+                Fresh Oven <span>Bakery</span>
+            </a>
+
+            <!-- Navigation -->
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="about.html" class="nav-cta active" onclick="toggleMenu()">About us</a></li>
+                    <li><a href="products.html" class="nav-cta" onclick="toggleMenu()">Products</a></li>
+                    <li><a href="contact.html" class="nav-cta" onclick="toggleMenu()">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header Banner -->
+    <div class="page-header">
+        <h1 class="page-title">About Us</h1>
+    </div>
+
+    <main>
+
+        <!-- Section 1: Our Story (Left Image / Right Text) -->
+        <section class="about-section">
+            <div class="about-image">
+                <img src="images/about_baker.png" alt="Baker decorating a cake">
+            </div>
+            <div class="about-content">
+                <h2 class="about-subtitle">Crafting Sweet Memories</h2>
+                <p class="about-text">
+                    At Fresh Oven Bakery, baking is not just a job; it's an art form we've perfected over decades. Our
+                    journey began with a simple passion: to bring the authentic taste of home-baked goodness to our
+                    community.
+                </p>
+                <p class="about-text">
+                    In our kitchen, our master bakers pour their heart and soul into every creation. From mixing the
+                    finest flour to the final delicate piping, every step is handled with precision and care.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 2: Our Products (Right Image / Left Text) -->
+        <section class="about-section reverse">
+            <div class="about-image">
+                <img src="images/about_products.png" alt="Display of fresh bakery products">
+            </div>
+            <div class="about-content">
+                <h2 class="about-subtitle">Freshness You Can Taste</h2>
+                <p class="about-text">
+                    We believe that great taste starts with great ingredients. That's why we source only the freshest
+                    organic milk, premium cocoa, and locally milled flour for our products.
+                </p>
+                <div class="quote-message">
+                    "We don't just bake cakes; we bake happiness for your special moments."
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Packing with Love (Left Image / Right Text) -->
+        <section class="about-section">
+            <div class="about-image">
+                <img src="images/about_packing.png" alt="Packing a cake box with ribbon">
+            </div>
+            <div class="about-content">
+                <div class="packing-message">
+                    <h2 class="about-subtitle">Packed with Love</h2>
+                    <p class="about-text">
+                        The experience doesn't end at the oven. We believe that receiving a Fresh Oven package should
+                        feel like receiving a gift.
+                    </p>
+                    <p class="about-text">
+                        Every order is meticulously packed in our signature eco-friendly boxes, sealed with a ribbon,
+                        and handled with the utmost care to ensure it reaches you in perfect condition—just as beautiful
+                        as it left our kitchen.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer (Same as Index) -->
+    <footer id="contact">
+        <div class="footer-container">
+            <!-- Brand & About -->
+            <div class="footer-brand">
+                <h2>Fresh Oven <span>Bakery</span></h2>
+                <p class="footer-desc">Baking happiness daily with the finest ingredients and passion. Taste the
+                    difference of handcrafted perfection.</p>
+                <div style="display: flex; gap: 10px;">
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        f</div>
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        in</div>
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        t</div>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html#products">Our Products</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-links">
+                <h3 class="footer-heading">Contact Us</h3>
+                <ul class="contact-info">
+                    <li>
+                        <span class="contact-icon">📍</span>
+                        <span>123 Bakery Street, Sweet Town, Food City - 500001</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">📞</span>
+                        <span>+91 98765 43210</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">✉️</span>
+                        <span>hello@freshovenbakery.com</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">⏰</span>
+                        <span>Mon - Sun: 8:00 AM - 10:00 PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Fresh Oven Bakery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navbar = document.getElementById('navbar');
+            navbar.classList.toggle('active');
+        }
+    </script>
+
+</body>
+
+</html>

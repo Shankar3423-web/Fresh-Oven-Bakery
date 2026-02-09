@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing & Checkout - Fresh Oven Bakery</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="billing.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header (Simple version for Billing) -->
+    <header class="product-header">
+        <div class="product-header-container">
+            <a href="products.html" class="logo">
+                <i class="fas fa-arrow-left"></i> Back to <span>Shop</span>
+            </a>
+            <div class="header-actions">
+                <div class="cart-icon-container">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="billing-main">
+        <div class="billing-container" id="billing-container">
+
+            <!-- Left Column: Cart Items -->
+            <div class="billing-left">
+                <h2 class="section-title">Your Cart</h2>
+                <div class="cart-items-list" id="billing-items">
+                    <!-- Items injected by billing.js / product.js -->
+                    <div class="loading-msg">Loading cart items...</div>
+                </div>
+            </div>
+
+            <!-- Right Column: Order Summary -->
+            <div class="billing-right">
+                <div class="order-summary-box">
+                    <h3 class="summary-title">Order Summary</h3>
+
+                    <div class="summary-list" id="summary-list">
+                        <!-- Summary rows injected here -->
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-total">
+                        <span>Grand Total</span>
+                        <span id="grand-total">₹0.00</span>
+                    </div>
+
+                    <button class="checkout-btn" onclick="alert('Proceeding to Payment Gateway...')">
+                        Place Order
+                    </button>
+
+                    <div class="secure-msg">
+                        <i class="fas fa-lock"></i> Secure Checkout
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>Fresh Oven <span>Bakery</span></h2>
+                <p class="footer-desc">Baking happiness daily.</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Fresh Oven Bakery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Logic -->
+    <script src="product.js"></script>
+
+</body>
+
+</html>

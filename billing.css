@@ -1,0 +1,244 @@
+/* Billing Page Specific Styles */
+
+.billing-main {
+    margin-top: 100px;
+    /* Offset fixed header */
+    padding: 2rem;
+    min-height: 80vh;
+    background-color: #f8f9fa;
+    /* Light grey background for contrast */
+}
+
+.billing-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    /* Left takes 2/3, Right takes 1/3 */
+    gap: 2rem;
+}
+
+/* Left Column: Cart Items */
+.billing-left {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1rem;
+    color: var(--text-primary);
+}
+
+.cart-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.bill-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #eee;
+}
+
+.bill-item:last-child {
+    border-bottom: none;
+}
+
+.bill-item-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.bill-item-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.bill-item-details {
+    flex: 1;
+}
+
+.bill-item-details h4 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.bill-item-size {
+    font-size: 0.85rem;
+    color: var(--primary-orange);
+    background: rgba(255, 140, 66, 0.1);
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.bill-price-row {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.price-qty {
+    font-weight: 700;
+    color: var(--primary-orange);
+}
+
+.bill-item-total {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    min-width: 80px;
+    text-align: right;
+}
+
+.bill-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mini-qty-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--text-primary);
+    transition: all 0.2s;
+}
+
+.mini-qty-btn:hover {
+    background: var(--primary-orange);
+    color: white;
+    border-color: var(--primary-orange);
+}
+
+/* Right Column: Order Summary */
+.billing-right {
+    position: relative;
+}
+
+.order-summary-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    /* Slightly stronger shadow */
+    position: sticky;
+    top: 120px;
+    /* Sticks when scrolling */
+}
+
+.summary-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-primary);
+}
+
+.summary-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+.summary-divider {
+    height: 1px;
+    background: #eee;
+    margin: 1rem 0;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 1rem;
+    background: var(--primary-orange);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    box-shadow: 0 4px 10px rgba(255, 140, 66, 0.4);
+}
+
+.checkout-btn:hover {
+    background: #e07b3b;
+    box-shadow: 0 6px 15px rgba(255, 140, 66, 0.6);
+}
+
+.secure-msg {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: #888;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+/* Empty Cart State */
+.empty-cart-msg {
+    text-align: center;
+    padding: 3rem;
+    color: var(--text-secondary);
+    font-size: 1.2rem;
+}
+
+.empty-cart-msg a {
+    color: var(--primary-orange);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .billing-container {
+        grid-template-columns: 1fr;
+    }
+
+    .order-summary-box {
+        position: static;
+        margin-top: 2rem;
+    }
+}

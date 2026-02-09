@@ -1,0 +1,267 @@
+/* Fresh Oven Bakery - Contact Page Styles */
+@import url('styles.css');
+
+/* Page Header */
+.page-header {
+    margin-top: 120px;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.page-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    color: var(--text-primary);
+    font-weight: 700;
+    display: inline-block;
+    position: relative;
+    margin-bottom: 0.5rem;
+}
+
+.page-title::after {
+    content: '';
+    display: block;
+    width: 60%;
+    height: 4px;
+    background: #e6a600;
+    /* Gold color from reference */
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* Dots Decoration */
+.header-dots {
+    color: #ADD8E6;
+    /* Light blue dots */
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.contact-message {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    margin-bottom: 3rem;
+}
+
+/* Contact Container Layout */
+.contact-container {
+    max-width: var(--container-width);
+    margin: 0 auto 5rem;
+    padding: 0 2rem;
+    display: flex;
+    gap: 4rem;
+    align-items: center;
+    /* Center vertically since content is reduced */
+}
+
+/* Left Side - Form */
+.contact-form-wrapper {
+    flex: 1;
+    position: relative;
+}
+
+/* Vertical Divider Line */
+.contact-form-wrapper::after {
+    content: '';
+    position: absolute;
+    right: -2rem;
+    top: 50px;
+    bottom: 50px;
+    width: 1px;
+    background-color: #d4a373;
+    /* Golden/brownish line */
+    opacity: 0.5;
+}
+
+.form-group {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 1.5rem;
+}
+
+.form-label {
+    width: 150px;
+    /* Fixed width for labels */
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--text-primary);
+    font-family: 'Playfair Display', serif;
+    /* Changed to more beautiful font */
+}
+
+.required {
+    color: red;
+}
+
+.form-input-container {
+    flex: 1;
+}
+
+.form-input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: 'Playfair Display', serif;
+    /* Consistent beautiful font */
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-input:focus {
+    border-color: var(--primary-orange);
+    outline: none;
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Buttons */
+.button-group {
+    display: flex;
+    gap: 1rem;
+    margin-left: 150px;
+    /* Align with inputs */
+    margin-top: 1rem;
+}
+
+.btn-submit,
+.btn-reset {
+    padding: 0.8rem 2rem;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    border: 1px solid #7cb9a8;
+    /* Teal border from reference */
+    font-family: 'Playfair Display', serif;
+    /* Beautiful font for buttons too */
+}
+
+.btn-submit {
+    background-color: #b8e0d4;
+    /* Light Teal background */
+    color: #333;
+}
+
+.btn-reset {
+    background-color: #b8e0d4;
+    color: #333;
+}
+
+.btn-submit:hover,
+.btn-reset:hover {
+    background-color: #aed9cc;
+    transform: translateY(-2px);
+}
+
+/* Right Side - Info & Image */
+.contact-info-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* Centered since there is only an image now */
+    text-align: center;
+    padding-left: 2rem;
+}
+
+.contact-image-frame {
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-image-frame img {
+    max-width: 300px;
+    height: auto;
+    display: block;
+}
+
+.info-block {
+    margin-bottom: 2rem;
+    width: 100%;
+    max-width: 350px;
+    /* Constrain text width */
+}
+
+.info-title {
+    color: #c59d5f;
+    /* Gold/Brown text color */
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.info-text {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+.info-subtitle {
+    font-weight: 600;
+    color: #333;
+    margin-top: 1rem;
+    display: block;
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #333;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin-top: 0.3rem;
+}
+
+.contact-link:hover {
+    color: var(--primary-orange);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .contact-container {
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    .contact-form-wrapper::after {
+        display: none;
+    }
+
+    .contact-info-wrapper {
+        padding-left: 0;
+        align-items: center;
+        text-align: center;
+    }
+
+    .form-group {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .form-label {
+        width: 100%;
+    }
+
+    .button-group {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .info-block {
+        text-align: center;
+    }
+
+    .contact-link {
+        justify-content: center;
+    }
+}

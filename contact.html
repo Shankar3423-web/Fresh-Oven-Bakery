@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Fresh Oven Bakery</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css"> <!-- Core Styles -->
+    <link rel="stylesheet" href="contact.css"> <!-- Page Specific Styles -->
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                Fresh Oven <span>Bakery</span>
+            </a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="about.html" class="nav-cta" onclick="toggleMenu()">About us</a></li>
+                    <li><a href="products.html" class="nav-cta" onclick="toggleMenu()">Products</a></li>
+                    <li><a href="contact.html" class="nav-cta active" onclick="toggleMenu()">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1 class="page-title">Contact Us</h1>
+        <div class="header-dots">♦♦♦♦</div>
+    </div>
+
+    <p class="contact-message">We would love to hear from you. Share your thoughts and queries with us!</p>
+
+    <main class="contact-container">
+        <!-- Left Side: Form -->
+        <div class="contact-form-wrapper">
+            <form action="#">
+                <div class="form-group">
+                    <label class="form-label">First Name:- <span class="required">*</span></label>
+                    <div class="form-input-container">
+                        <input type="text" class="form-input" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Last Name:- <span class="required">*</span></label>
+                    <div class="form-input-container">
+                        <input type="text" class="form-input" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Mobile:- <span class="required">*</span></label>
+                    <div class="form-input-container">
+                        <input type="tel" class="form-input" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Email:- <span class="required">*</span></label>
+                    <div class="form-input-container">
+                        <input type="email" class="form-input" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">City:- <span class="required">*</span></label>
+                    <div class="form-input-container">
+                        <input type="text" class="form-input" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Zip Code:- <span class="required">*</span></label>
+                    <div class="form-input-container">
+                        <input type="text" class="form-input" required>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" class="btn-submit">Submit</button>
+                    <button type="reset" class="btn-reset">Reset</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Right Side: Info & Image -->
+        <div class="contact-info-wrapper">
+            <div class="contact-image-frame">
+                <!-- Using the generated "letter" image which matches the "submitted a letter" idea -->
+                <img src="images/contact_letter.png" alt="Message Submitted Envelope Art">
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-container">
+            <!-- Brand & About -->
+            <div class="footer-brand">
+                <h2>Fresh Oven <span>Bakery</span></h2>
+                <p class="footer-desc">Baking happiness daily with the finest ingredients and passion. Taste the
+                    difference of handcrafted perfection.</p>
+                <div style="display: flex; gap: 10px;">
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        f</div>
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        in</div>
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        t</div>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html#products">Our Products</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-links">
+                <h3 class="footer-heading">Contact Us</h3>
+                <ul class="contact-info">
+                    <li>
+                        <span class="contact-icon">📍</span>
+                        <span>123 Bakery Street, Sweet Town, Food City - 500001</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">📞</span>
+                        <span>+91 98765 43210</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">✉️</span>
+                        <span>hello@freshovenbakery.com</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">⏰</span>
+                        <span>Mon - Sun: 8:00 AM - 10:00 PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Fresh Oven Bakery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navbar = document.getElementById('navbar');
+            navbar.classList.toggle('active');
+        }
+    </script>
+
+</body>
+
+</html>

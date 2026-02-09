@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - Fresh Oven Bakery</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css"> <!-- Core Styles -->
+    <link rel="stylesheet" href="product.css"> <!-- Product Page Styles -->
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Specialized Product Header -->
+    <header class="product-header">
+        <div class="product-header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                Fresh Oven <span>Bakery</span>
+            </a>
+
+            <!-- Right Actions: Filter & Cart & Billing -->
+            <div class="header-actions">
+
+                <!-- Category Dropdown -->
+                <div class="search-filter-container">
+                    <button class="filter-btn" onclick="toggleFilter()">
+                        <i class="fas fa-bars"></i> Categories <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="filter-dropdown" id="filterDropdown">
+                        <div class="filter-option" onclick="scrollToSection('cakes-section')">Cakes</div>
+                        <div class="filter-option" onclick="scrollToSection('pastries-section')">Pastries</div>
+                        <div class="filter-option" onclick="scrollToSection('cookies-section')">Cookies</div>
+                        <div class="filter-option" onclick="scrollToSection('croissants-section')">Croissants</div>
+                        <div class="filter-option" onclick="scrollToSection('puffs-section')">Puffs</div>
+                        <div class="filter-option" onclick="scrollToSection('chocolates-section')">Chocolates</div>
+                    </div>
+                </div>
+
+                <!-- Cart Icon -->
+                <div class="cart-icon-container">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+
+                <!-- Billing Button -->
+                <a href="billing.html" class="billing-btn">Billing</a>
+
+                <!-- Mobile Menu (Standard) -->
+                <button class="mobile-menu-btn" onclick="toggleMenu()" style="margin-left: 0.5rem;">☰</button>
+            </div>
+
+            <!-- Standard Nav (Hidden on mobile via CSS usually, sticking to consistent nav for consistency) -->
+            <nav id="navbar" style="display: none;"> <!-- Hidden conceptually as this page has special header -->
+                <ul>
+                    <li><a href="about.html" class="nav-cta">About us</a></li>
+                    <li><a href="products.html" class="nav-cta active">Products</a></li>
+                    <li><a href="contact.html" class="nav-cta">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="products-main">
+
+        <!-- Cakes Category Section -->
+        <section id="cakes-section" class="category-section">
+            <div class="category-header">
+                <h2 class="category-title">Fresh Cakes</h2>
+                <div class="category-divider"></div>
+                <p style="color: var(--text-secondary);">Handcrafted with love, available in various sizes.</p>
+            </div>
+
+            <div class="products-grid" id="cakesGrid">
+                <!-- Products will be injected here by product.js -->
+            </div>
+        </section>
+
+        <!-- Pastries Category Section -->
+        <section id="pastries-section" class="category-section" style="margin-top: 4rem;">
+            <div class="category-header">
+                <h2 class="category-title">Delicious Pastries</h2>
+                <div class="category-divider"></div>
+                <p style="color: var(--text-secondary);">Sweet slices of heaven for your daily cravings.</p>
+            </div>
+
+            <div class="products-grid" id="pastriesGrid">
+                <!-- Pastries will be injected here by product.js -->
+            </div>
+        </section>
+
+        <!-- Cookies Category Section -->
+        <section id="cookies-section" class="category-section" style="margin-top: 4rem;">
+            <div class="category-header">
+                <h2 class="category-title">Crunchy Cookies</h2>
+                <div class="category-divider"></div>
+                <p style="color: var(--text-secondary);">Baked to perfection, perfect for tea time.</p>
+            </div>
+
+            <div class="products-grid" id="cookiesGrid">
+                <!-- Cookies will be injected here by product.js -->
+            </div>
+        </section>
+
+        <!-- Croissants Category Section -->
+        <section id="croissants-section" class="category-section" style="margin-top: 4rem; margin-bottom: 4rem;">
+            <div class="category-header">
+                <h2 class="category-title">Flaky Croissants</h2>
+                <div class="category-divider"></div>
+                <p style="color: var(--text-secondary);">Golden layers of buttery perfection.</p>
+            </div>
+
+            <div class="products-grid" id="croissantsGrid">
+                <!-- Croissants will be injected here by product.js -->
+            </div>
+        </section>
+
+        <!-- Puffs Category Section -->
+        <section id="puffs-section" class="category-section" style="margin-top: 4rem; margin-bottom: 4rem;">
+            <div class="category-header">
+                <h2 class="category-title">Savory Puffs</h2>
+                <div class="category-divider"></div>
+                <p style="color: var(--text-secondary);">Hot, flaky, and full of flavor.</p>
+            </div>
+
+            <div class="products-grid" id="puffsGrid">
+                <!-- Puffs will be injected here by product.js -->
+            </div>
+        </section>
+
+        <!-- Chocolates Category Section -->
+        <section id="chocolates-section" class="category-section" style="margin-top: 4rem; margin-bottom: 4rem;">
+            <div class="category-header">
+                <h2 class="category-title">Handcrafted Chocolates</h2>
+                <div class="category-divider"></div>
+                <p style="color: var(--text-secondary);">Pure indulgence in every bite.</p>
+            </div>
+
+            <div class="products-grid" id="chocolatesGrid">
+                <!-- Chocolates will be injected here by product.js -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>Fresh Oven <span>Bakery</span></h2>
+                <p class="footer-desc">Baking happiness daily.</p>
+                <div style="display: flex; gap: 10px;">
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        f</div>
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        in</div>
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        t</div>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Our Products</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3 class="footer-heading">Contact Us</h3>
+                <ul class="contact-info">
+                    <li><span class="contact-icon">📞</span><span>+91 98765 43210</span></li>
+                    <li><span class="contact-icon">✉️</span><span>hello@freshovenbakery.com</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Fresh Oven Bakery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart & Product Logic -->
+    <script src="product.js"></script>
+    <script>
+        function toggleFilter() {
+            const dropdown = document.getElementById('filterDropdown');
+            dropdown.classList.toggle('active');
+        }
+
+        // Scroll to Specific Section
+        function scrollToSection(sectionId) {
+            document.getElementById('filterDropdown').classList.remove('active');
+
+            const section = document.getElementById(sectionId);
+            if (section) {
+                // Calculation to offset fixed header height
+                const headerOffset = 100;
+                const elementPosition = section.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: "smooth"
+                });
+            }
+        }
+    </script>
+
+</body>
+
+</html>

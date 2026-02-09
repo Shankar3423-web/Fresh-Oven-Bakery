@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Oven Bakery</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Fresh Oven Bakery - Delicious pastries, breads, and cakes baked fresh daily.">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <!-- Logo / Title -->
+            <a href="#" class="logo">
+                Fresh Oven <span>Bakery</span>
+            </a>
+
+            <!-- Navigation -->
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="about.html" class="nav-cta" onclick="toggleMenu()">About us</a></li>
+                    <li><a href="products.html" class="nav-cta" onclick="toggleMenu()">Products</a></li>
+                    <li><a href="contact.html" class="nav-cta" onclick="toggleMenu()">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Image Slider -->
+    <section class="hero-slider">
+        <!-- Slide 1: Sweets -->
+        <div class="slide active">
+            <img src="images/hero_sweets.png" alt="Delicious Cakes and Pastries">
+            <div class="hero-content">
+                <h2 class="hero-title">Sweet Indulgence</h2>
+                <p class="hero-description">Handcrafted cakes & premium cookies</p>
+                <button class="order-btn">Order Now</button>
+            </div>
+        </div>
+
+        <!-- Slide 2: Savory -->
+        <div class="slide">
+            <img src="images/hero_savory.png" alt="Puffs and Savory Bakery Items">
+            <div class="hero-content">
+                <h2 class="hero-title">Savory Delights</h2>
+                <p class="hero-description">Freshly baked puffs & croissants</p>
+                <button class="order-btn">Order Now</button>
+            </div>
+        </div>
+
+        <!-- Navigation Arrows -->
+        <button class="prev-btn" onclick="prevSlide()">&#10094;</button>
+        <button class="next-btn" onclick="nextSlide()">&#10095;</button>
+
+        <!-- Dots -->
+        <div class="slider-controls">
+            <div class="control-btn active" onclick="goToSlide(0)"></div>
+            <div class="control-btn" onclick="goToSlide(1)"></div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main id="products">
+        <div class="section-title-container">
+            <h2 class="section-title">Our Products</h2>
+        </div>
+
+        <div class="product-grid">
+            <!-- Card 1: Cakes -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="images/card_cakes.png" alt="Cakes">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Cakes</h3>
+                    <p class="card-desc">All types of cakes available</p>
+                    <p class="card-message">Same day baked cakes!</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Cookies -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="images/card_cookies.png" alt="Cookies">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Cookies</h3>
+                    <p class="card-desc">Crispy & Chewy Delight</p>
+                    <p class="card-message">Melt in your mouth goodness</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Pastries -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="images/card_pastries.png" alt="Pastries">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Pastries</h3>
+                    <p class="card-desc">French Style Assortment</p>
+                    <p class="card-message">Taste of elegance in every bite</p>
+                </div>
+            </div>
+
+            <!-- Card 4: Croissants -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="images/card_croissants.png" alt="Croissants">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Croissants</h3>
+                    <p class="card-desc">Golden Flaky Layers</p>
+                    <p class="card-message">Buttery perfection</p>
+                </div>
+            </div>
+
+            <!-- Card 5: Puffs -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="images/card_puffs.png" alt="Puffs">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Puffs</h3>
+                    <p class="card-desc">Crispy Savory Snacks</p>
+                    <p class="card-message">Veg & Non-Veg Puffs Available</p>
+                </div>
+            </div>
+
+            <!-- Card 6: Chocolates -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="images/card_chocolates.png" alt="Chocolates">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Chocolates</h3>
+                    <p class="card-desc">Artisanal Handmade Truffles</p>
+                    <p class="card-message">A luxury treat for your soul</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="section-title-container">
+            <h2 class="section-title">Why to Choose us</h2>
+        </div>
+
+        <div class="features-grid">
+            <!-- Feature 1: Fresh Ingredients -->
+            <div class="feature-item">
+                <div class="feature-icon-box">
+                    <!-- Milk/Wheat Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 21h10" />
+                        <rect x="9" y="3" width="6" height="7" rx="2" />
+                        <path d="M5 21v-7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v7" />
+                        <path d="M9 7h6" />
+                    </svg>
+                </div>
+                <h3 class="feature-title">Fresh Ingredients</h3>
+                <p class="feature-desc">We use only the finest, locally sourced organic ingredients.</p>
+            </div>
+
+            <!-- Feature 2: Baked Daily -->
+            <div class="feature-item">
+                <div class="feature-icon-box">
+                    <!-- Bakery/Clock Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10" />
+                        <polyline points="12 6 12 12 16 14" />
+                    </svg>
+                </div>
+                <h3 class="feature-title">Baked Daily</h3>
+                <p class="feature-desc">Every item is baked fresh every single morning.</p>
+            </div>
+
+            <!-- Feature 3: Handcrafted Cakes -->
+            <div class="feature-item">
+                <div class="feature-icon-box">
+                    <!-- Cake Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8" />
+                        <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1" />
+                        <path d="M2 21h20" />
+                        <path d="M7 8v2" />
+                        <path d="M12 8v2" />
+                        <path d="M17 8v2" />
+                        <path d="M7 4h.01" />
+                        <path d="M12 4h.01" />
+                        <path d="M17 4h.01" />
+                    </svg>
+                </div>
+                <h3 class="feature-title">Handcrafted Cakes</h3>
+                <p class="feature-desc">Masterfully designed cakes for your special moments.</p>
+            </div>
+
+            <!-- Feature 4: Fast Delivery -->
+            <div class="feature-item">
+                <div class="feature-icon-box">
+                    <!-- Truck Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="1" y="3" width="15" height="13" />
+                        <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                        <circle cx="5.5" cy="18.5" r="2.5" />
+                        <circle cx="18.5" cy="18.5" r="2.5" />
+                    </svg>
+                </div>
+                <h3 class="feature-title">Fast Delivery</h3>
+                <p class="feature-desc">Lightning fast delivery to your doorstep.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-container">
+            <!-- Brand & About -->
+            <div class="footer-brand">
+                <h2>Fresh Oven <span>Bakery</span></h2>
+                <p class="footer-desc">Baking happiness daily with the finest ingredients and passion. Taste the
+                    difference of handcrafted perfection.</p>
+                <!-- Social Placeholders -->
+                <div style="display: flex; gap: 10px;">
+                    <!-- Simple CSS circles for placeholders -->
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        f</div>
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        in</div>
+                    <div
+                        style="width: 35px; height: 35px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">
+                        t</div>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#products">Our Products</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-links">
+                <h3 class="footer-heading">Contact Us</h3>
+                <ul class="contact-info">
+                    <li>
+                        <span class="contact-icon">📍</span>
+                        <span>123 Bakery Street, Sweet Town, Food City - 500001</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">📞</span>
+                        <span>+91 98765 43210</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">✉️</span>
+                        <span>hello@freshovenbakery.com</span>
+                    </li>
+                    <li>
+                        <span class="contact-icon">⏰</span>
+                        <span>Mon - Sun: 8:00 AM - 10:00 PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Fresh Oven Bakery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const navbar = document.getElementById('navbar');
+            navbar.classList.toggle('active');
+        }
+
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.control-btn');
+        const totalSlides = slides.length;
+        let slideInterval;
+
+        function showSlide(index) {
+            // Reset state
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+
+            // Handle wrapping
+            if (index >= totalSlides) currentSlide = 0;
+            else if (index < 0) currentSlide = totalSlides - 1;
+            else currentSlide = index;
+
+            // Activate new slide
+            slides[currentSlide].classList.add('active');
+            dots[currentSlide].classList.add('active');
+        }
+
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+            resetTimer();
+        }
+
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+            resetTimer();
+        }
+
+        function goToSlide(index) {
+            showSlide(index);
+            resetTimer();
+        }
+
+        function resetTimer() {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(nextSlide, 5000); // 5 seconds
+        }
+
+        // Initialize Auto-play
+        slideInterval = setInterval(nextSlide, 5000); // 5 seconds
+    </script>
+
+</body>
+
+</html>
